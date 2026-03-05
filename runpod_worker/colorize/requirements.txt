@@ -1,0 +1,8 @@
+numpy==1.26.4
+opencv-python-headless==4.11.0.86
+Pillow==10.0.1
+fastai==1.0.61
+deoldify==0.0.1
+runpod==1.8.1
+requests
+certifi
